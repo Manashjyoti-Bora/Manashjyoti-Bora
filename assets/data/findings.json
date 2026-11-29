@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T13:15:30Z",
+  "generated_at": "2026-11-29T20:55:55Z",
   "source": "live",
   "repos": [
     {
@@ -12,7 +12,7 @@
       ],
       "env_in_git": false,
       "pushed_at": "2026-11-29",
-      "size_kb": 3719
+      "size_kb": 2964
     },
     {
       "name": "autoreel-zen",
