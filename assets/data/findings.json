@@ -1,7 +1,19 @@
 {
-  "generated_at": "2026-12-04T14:41:31Z",
+  "generated_at": "2026-12-04T15:23:58Z",
   "source": "live",
   "repos": [
+    {
+      "name": "Manashjyoti-Bora",
+      "score": 3,
+      "passed": [
+        "readme",
+        "gitignore",
+        "ci"
+      ],
+      "env_in_git": false,
+      "pushed_at": "2026-12-04",
+      "size_kb": 3713
+    },
     {
       "name": "aurevyn-store",
       "score": 5,
@@ -15,18 +27,6 @@
       "env_in_git": false,
       "pushed_at": "2026-12-04",
       "size_kb": 3624
-    },
-    {
-      "name": "Manashjyoti-Bora",
-      "score": 3,
-      "passed": [
-        "readme",
-        "gitignore",
-        "ci"
-      ],
-      "env_in_git": false,
-      "pushed_at": "2026-12-04",
-      "size_kb": 3713
     },
     {
       "name": "autoreel-zen",
