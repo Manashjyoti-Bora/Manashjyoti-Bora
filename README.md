@@ -40,7 +40,7 @@
 <!--DAYBREAK:END-->
 
 <!--STATE:START-->
-| 1,343 commits | 0-day streak | 2/2 apps live | 62% hygiene | 0 postcards |
+| 1,344 commits | 0-day streak | 2/2 apps live | 62% hygiene | 0 postcards |
 | :--: | :--: | :--: | :--: | :--: |
 <!--STATE:END-->
 
@@ -105,8 +105,8 @@ There is a third property worth naming: **the pipeline verifies itself**. [`doct
 <!--VITALS:START-->
 | metric | value | how it is measured |
 | --- | --- | --- |
-| commits, all repos | 1,343 | the GitHub commits API, walked once per repo |
-| hand-written | 260 (19%) | commits whose author is not `github-actions[bot]` |
+| commits, all repos | 1,344 | the GitHub commits API, walked once per repo |
+| hand-written | 248 (18%) | commits whose author is not `github-actions[bot]` |
 | public repositories | 7 | `/users/…/repos?type=owner` |
 | streak | 0 days | public contribution calendar |
 | followers / stars | 10 / 3 | user + repo objects |

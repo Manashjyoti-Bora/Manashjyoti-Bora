@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T08:58:34Z",
+  "generated_at": "2026-12-07T12:59:47Z",
   "source": "live",
   "dates": [
     "2026-09-03",
@@ -91,8 +91,8 @@
     "repos": 7,
     "followers": 10,
     "stars": 3,
-    "commits_total": 1343,
-    "commits_dev": 260,
+    "commits_total": 1344,
+    "commits_dev": 248,
     "last_push": "2026-12-07",
     "top_lang": "TypeScript",
     "streak": 0
@@ -106,7 +106,7 @@
       "forks": 0,
       "pushed_at": "2026-12-07",
       "desc": "",
-      "commits": 1117
+      "commits": 1118
     },
     {
       "name": "aurevyn-store",
