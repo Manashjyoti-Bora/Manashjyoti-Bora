@@ -1,15 +1,15 @@
 {
-  "total": 1369,
+  "total": 1370,
   "rows": [
     {
       "name": "Manashjyoti-Bora",
-      "commits": 1143,
-      "share": 0.8349
+      "commits": 1144,
+      "share": 0.835
     },
     {
       "name": "aurevyn-store",
       "commits": 128,
-      "share": 0.0935
+      "share": 0.0934
     },
     {
       "name": "portfolio",
@@ -19,7 +19,7 @@
     {
       "name": "autoreel-zen",
       "commits": 25,
-      "share": 0.0183
+      "share": 0.0182
     },
     {
       "name": "taskflow-enterprise",
@@ -37,5 +37,5 @@
       "share": 0.0095
     }
   ],
-  "bot_share": 0.8349
+  "bot_share": 0.835
 }
