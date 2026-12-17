@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T23:00:33Z",
+  "generated_at": "2026-12-17T00:52:40Z",
   "source": "live",
   "repos": [
     {
@@ -12,7 +12,7 @@
       ],
       "env_in_git": false,
       "pushed_at": "2026-12-16",
-      "size_kb": 3831
+      "size_kb": 3856
     },
     {
       "name": "aurevyn-store",
