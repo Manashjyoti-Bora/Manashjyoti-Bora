@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22 21:24 UTC",
+  "generated_at": "2026-12-22 21:52 UTC",
   "rows": [
     {
       "status": 200,
@@ -7,14 +7,14 @@
         200,
         200
       ],
-      "ms": 461,
-      "fingerprint": "6b4b4c34dff3",
+      "ms": 250,
+      "fingerprint": "48e01e08a7d2",
       "content_type": "text/html; charset=utf-8",
       "bytes": 8192,
       "server": "Vercel",
       "url": "https://portfolio-manashjyoti-bora.vercel.app",
       "label": "portfolio",
-      "repeat_n": 3
+      "repeat_n": 2
     },
     {
       "status": 200,
@@ -22,14 +22,14 @@
         200,
         200
       ],
-      "ms": 145,
+      "ms": 52,
       "fingerprint": "5641119c4983",
       "content_type": "text/html; charset=utf-8",
       "bytes": "32674",
       "server": "Vercel",
       "url": "https://nexusmart-dusky.vercel.app",
       "label": "nexusmart",
-      "repeat_n": 522
+      "repeat_n": 524
     }
   ]
 }
