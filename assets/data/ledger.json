@@ -1,9 +1,9 @@
 {
-  "total": 1608,
+  "total": 1609,
   "rows": [
     {
       "name": "Manashjyoti-Bora",
-      "commits": 1382,
+      "commits": 1383,
       "share": 0.8595
     },
     {
@@ -29,7 +29,7 @@
     {
       "name": "devhire-pro-ats",
       "commits": 16,
-      "share": 0.01
+      "share": 0.0099
     },
     {
       "name": "nexusmart",
