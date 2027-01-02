@@ -1,10 +1,10 @@
 {
-  "total": 1614,
+  "total": 1615,
   "rows": [
     {
       "name": "Manashjyoti-Bora",
-      "commits": 1388,
-      "share": 0.86
+      "commits": 1389,
+      "share": 0.8601
     },
     {
       "name": "aurevyn-store",
@@ -34,8 +34,8 @@
     {
       "name": "nexusmart",
       "commits": 13,
-      "share": 0.0081
+      "share": 0.008
     }
   ],
-  "bot_share": 0.86
+  "bot_share": 0.8601
 }
